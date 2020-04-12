@@ -1,1 +1,1 @@
-# Here are three templates for Binary Search:
+Here are three templates for Binary Search:
