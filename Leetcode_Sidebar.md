@@ -4,10 +4,17 @@
 * [Binary Tree]
 * [N-ary Tree]
 * [Binary Search Tree]
+* [Hash Table]
+* [LinkedList]
+* [Array and String]
 
 ## Tag Guide
 * [Array]
 * [LinkedList]
+* [HashTable]
+* [HashSet]
+* [Stack]
+* [DFS & BFS]
 
 ## Communication
 
