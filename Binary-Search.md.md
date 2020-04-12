@@ -1,4 +1,8 @@
-Here are three templates for Binary Search:
-For beginners:
+## Getting started:
 
-If you are familiar with these, you can go to next step:
+## Beginner:
+
+## Advanced:
+
+## Some smart solutions:
+
