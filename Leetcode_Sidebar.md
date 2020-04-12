@@ -16,8 +16,9 @@
 * [Stack]
 * [DFS & BFS]
 
-## Communication
-
+## 30-Day LeetCoding Challenge
+Week2:
+Last Stone Weight
 
 
 ## Information
