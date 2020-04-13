@@ -18,7 +18,7 @@
 
 ## 30-Day LeetCoding Challenge
 Week2:
-[Last Stone Weight] (https://github.com/Lunaxx88/Leetcode/blob/master/1046.%20Last%20Stone%20Weight.md)
+[Last Stone Weight](https://github.com/Lunaxx88/Leetcode/blob/master/1046.%20Last%20Stone%20Weight.md)
 * Priority, Time O(nlogn), Space  O(n)
 
 ## Information
